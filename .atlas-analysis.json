@@ -1,0 +1,100 @@
+{
+  "projectType": "saas",
+  "projectName": "Muni Kiosk Frontend",
+  "projectDescription": "Municipal kiosk application for Arequipa citizens to manage taxes, payments, and consultations",
+  "theme": "linden",
+  "primaryColor": "#0F70B3",
+  "lightColor": "#2E8FED",
+  "darkColor": "#0A4A7A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/authentication",
+              "features/online-payments",
+              "features/online-queries",
+              "features/tax-management"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/deployment",
+              "guides/electron-setup",
+              "guides/api-integration",
+              "guides/state-management"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Pages",
+            "pages": [
+              "components/home",
+              "components/login",
+              "components/estado-cuenta",
+              "components/consultas"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "components/auth-service",
+              "components/impuestos-service",
+              "components/api-client"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/authentication",
+              "api/impuestos",
+              "api/infracciones"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Authentication with auto-refresh tokens",
+    "Municipal tax payment processing (Predial, Vehicular, Arbitrios)",
+    "Traffic infractions management",
+    "Online queries and consultations",
+    "Shopping cart with state persistence",
+    "PDF generation for receipts",
+    "Electron desktop deployment",
+    "Responsive kiosk UI with animations"
+  ],
+  "publicApiSurface": [
+    "login(payload)",
+    "logout()",
+    "buscarContribuyentes(numeroDocumento)",
+    "traerDeudaImpuestos({ conApagId, admCodigo })",
+    "traerPredios(admCodigo)",
+    "traerDeudaArbitrios(admCodigo)",
+    "traerDeudaInfracciones({ infractorDni })",
+    "useCartStore",
+    "useAuthStore"
+  ]
+}
